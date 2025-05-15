@@ -1,6 +1,6 @@
 # DBOPERATIONS-module
 
-`dbOperations.py` on moduuli, joka tarjoaa perustyökalut tietokannan objektien käyttämiseen. Se sisältää seuraavat luokat:
+`dbOperations.py` on moduuli, joka tarjoaa perustyökalut tietokannan objektien käyttämiseen. Moduuli perustuu `PsycoPG2`-kirjastoon se sisältää seuraavat luokat:
 
 | Luokka | Käyttötarkoitus |
 |---|---|
@@ -61,7 +61,7 @@ arvoksi _newValue_, kun ehtosarkkeen _criteriaColumn_ arvona on _criteriaValue_
 
 * `updateBinaryField(self, table: str, column: str, criteriaColumn: str, criteriaValue, data) -> None` : Päivitetään taulun _table_ binäärisaraketta _column_, kun ehtosarakkeen _criteriaColumn_ arvona on _criteriaValue_, binääritieto on data-argumenttina
  
-### AddToTable
+### addToTable
 `addToTable(self, table: str, data: dict)`-metodilla lisätään sanakirjan tiedot taulun uudeksi tietueeksi. Sanakirjan avaimet ovat samat, kuin taulun sarakkeiden nimet. Seuraavassa esimerkissä lisätään tauluun `asiakas` sarakkeiden `etunimi` ja `sukunimi` arvot
 
 Esimerkki:
@@ -76,3 +76,14 @@ settingsDictionary = {'server': 'localhost',
 dbconnection = dbOperations.DbConnection(settingsDictionary)
 dbconnection.addToTable('asiakas', {'etunimi': 'Erkki', 'sukunimi': 'Esimerkki'})
 ```
+
+### readAllColumnsFromTable
+Metodi palauttaa taulun rivin monikkona (tuple). Jos tulosjoukossa (resultset) on useita rivejä niistä modostuu lista (list)
+
+```python
+dbconnection2 = dbOperations.DbConnection(settingsDictionary)
+asiakasLista = dbconnection2.readAllColumnsFromTable('asiakas')
+print(asiakasLista)
+```
+
+Esimerkin koodi tulostaa seuraavat tiedot: `[('Erkki', 'Esimerkki'), ('Essi', 'Esimerkki')]`
