@@ -28,11 +28,11 @@ Palvelimen nimenä `server` voi käyttää palvelimen nimeä tai IP-osoitetta.
 
 | Ominaisuudet (kenttä) | Sisältö |
 |---|---|
-self.server | Palvelimen nimi tai IP-osoite
-self.port | Palvelimen käyttämä porttinumero
-self.databaseName  | Tietokannan nimi
-self.userName | Käyttäjätunnus
-self.password | Tunnukseen liiitetty salasana
-self.connectionString | Edellisistä tiedoista muodostettu yteysmerkkijono
+`self.server` | Palvelimen nimi tai IP-osoite
+`self.port` | Palvelimen käyttämä porttinumero
+`self.databaseName`  | Tietokannan nimi
+`self.userName` | Käyttäjätunnus
+`self.password` | Tunnukseen liiitetty salasana
+`self.connectionString` | Edellisistä tiedoista muodostettu yteysmerkkijono
 
 ### Metodit 
