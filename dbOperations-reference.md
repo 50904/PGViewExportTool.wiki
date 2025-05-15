@@ -42,4 +42,4 @@ Luokasta muodostetuilla olioilla on seuraavat metodit
 | Metodit | Käyttötarkoitus |
 |---|---|
 `def addToTable(self, table: str, data: dict) -> None` | Lisää tauluun _table_ tiedot sanakirjasta _dict_
-`readAllColumnsFromTable(self, table: str) -> list | None`
+`readAllColumnsFromTable(self, table: str) -> list | None` |
