@@ -63,3 +63,16 @@ arvoksi _newValue_, kun ehtosarkkeen _criteriaColumn_ arvona on _criteriaValue_
  
 ### AddToTable
 `addToTable(self, table: str, data: dict)`-metodilla lisätään sanakirjan tiedot taulun uudeksi tietueeksi. Sanakirjan avaimet ovat samat, kuin taulun sarakkeiden nimet. Seuraavassa esimerkissä lisätään tauluun `asiakas` sarakkeiden `etunimi` ja `sukunimi` arvot
+
+Esimerkki:
+
+```python
+settingsDictionary = {'server': 'localhost',
+                      'port': '5432',
+                      'database': 'testaus',
+                      'userName': 'postgres',
+                      'password': 'Q2werty7'}
+
+dbconnection = dbOperations.DbConnection(settingsDictionary)
+dbconnection.addToTable('asiakas', {'etunimi': 'Erkki', 'sukunimi': 'Esimerkki'})
+```
