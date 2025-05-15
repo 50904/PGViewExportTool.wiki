@@ -44,7 +44,7 @@ Luokasta muodostetuilla olioilla on seuraavat metodit
 
 Metodit:
 
-* `addToTable(self, table: str, data: dict) -> None`` : Lisää tauluun table tiedot sanakirjasta dict
+* `addToTable(self, table: str, data: dict) -> None` : Lisää tauluun table tiedot sanakirjasta dict
 * `deleteRowsFromTable(self, table, criteriaColumn, criteriaValue) -> None` : Poistaa taulusta table rivit , joissa sarakkeen criteriaColumn arvo on_criteriaValue_
 * `filterColumsFromTable(self, table: str, columns: list, filter:str) -> list | None` : Lukee taulusta table ehdot criteria täyttävät rivit columns
 * `getPgTimestamp(self) -> str` : Hakee tietokantapalvelimelta aikaleiman ja muuntaa sen Python-muotoon
