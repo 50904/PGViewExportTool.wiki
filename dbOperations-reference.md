@@ -45,3 +45,4 @@ Metodit:
 * `readAllColumnsFromTable(self, table: str) -> list | None` : Lukee taulun _table_ kaikkien sarakkeiden tiedot
 * `readColumsFromTable(self, table: str, columns: list) -> list` :Lukee taulusta _table_ listana _columns_ anettujen sarakkeiden tiedot
 * `filterColumsFromTable(self, table: str, columns: list, filter:str) -> list | None` : Lukee taulusta _table_ ehdot _criteria_ täyttävät rivit _columns_
+* `getPgTimestamp(self) -> str` : Hakee tietokantapalvelimelta aikaleiman ja muuntaa sen Python-muotoon
