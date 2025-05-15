@@ -39,7 +39,7 @@ Palvelimen nimenä `server` voi käyttää palvelimen nimeä tai IP-osoitetta.
 
 Luokasta muodostetuilla olioilla on seuraavat metodit
 
-| Metodit | Käyttötarkoitus |
-|---|---|
-`def addToTable(self, table: str, data: dict) -> None` | Lisää tauluun _table_ tiedot sanakirjasta _dict_
-`readAllColumnsFromTable(self, table: str) -> list (|) None` | Lukee taulun _table_ kaikkien sarakkeiden tiedot
+Metodit:
+
+* `def addToTable(self, table: str, data: dict) -> None` | Lisää tauluun _table_ tiedot sanakirjasta _dict_
+* `readAllColumnsFromTable(self, table: str) -> list | None` : Lukee taulun _table_ kaikkien sarakkeiden tiedot
