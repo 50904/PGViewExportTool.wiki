@@ -44,15 +44,15 @@ Luokasta muodostetuilla olioilla on seuraavat metodit
 
 Metodit:
 
-* `addToTable(self, table: str, data: dict) -> None` : Lisää tauluun table tiedot sanakirjasta dict
+* `addToTable(self, table: str, data: dict) -> None` : Lisää tauluun table tiedot sanakirjasta _dict_
 
-* `deleteRowsFromTable(self, table, criteriaColumn, criteriaValue) -> None` : Poistaa taulusta table rivit , joissa sarakkeen criteriaColumn arvo on_criteriaValue_
+* `deleteRowsFromTable(self, table, criteriaColumn, criteriaValue) -> None` : Poistaa taulusta table rivit , joissa sarakkeen criteriaColumn arvo on _criteriaValue_
 
-* `filterColumsFromTable(self, table: str, columns: list, filter:str) -> list | None` : Lukee taulusta table ehdot criteria täyttävät rivit columns
+* `filterColumsFromTable(self, table: str, columns: list, filter:str) -> list | None` : Lukee taulusta _table_ ehdot _criteria_ täyttävät rivit _columns_
 
 * `getPgTimestamp(self) -> str` : Hakee tietokantapalvelimelta aikaleiman ja muuntaa sen Python-muotoon
 
-* `modifyTableData(self, table: str, column: str, newValue, criteriaColumn: str, criteriaValue) -> None` : Muokataan taulun table sarakkeen colunm 
+* `modifyTableData(self, table: str, column: str, newValue, criteriaColumn: str, criteriaValue) -> None` : Muokataan taulun _table_ sarakkeen colunm 
 arvoksi newValue, kun ehtosarkkeen criteriaColumn arvona on criteriaValue
 
 * `readAllColumnsFromTable(self, table: str) -> list | None` : Lukee taulun table kaikkien sarakkeiden tiedot
@@ -61,3 +61,5 @@ arvoksi newValue, kun ehtosarkkeen criteriaColumn arvona on criteriaValue
 
 * `updateBinaryField(self, table: str, column: str, criteriaColumn: str, criteriaValue, data) -> None` : Päivitetään taulun table binäärisaraketta column, kun ehtosarakkeen criteriaColumn arvona on criteriaValue, binääritieto on data-argumenttina
  
+### AddToTable
+`addToTable(self, table: str, data: dict)`-metodilla lisätään sanakirjan tiedot taulun uudeksi tietueeksi. Sanakirjan avaimet ovat samat, kuin taulun sarakkeiden nimet. Seuraavassa esimerkissä lisätään tauluun `asiakas` sarakkeiden `etunim` ja `sukunimi` arvot
