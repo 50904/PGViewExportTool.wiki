@@ -78,7 +78,7 @@ dbconnection.addToTable('asiakas', {'etunimi': 'Erkki', 'sukunimi': 'Esimerkki'}
 ```
 
 ### readAllColumnsFromTable
-Metodi palauttaa taulun rivin monikkona (tuple). Jos tulosjoukossa (resultset) on useita rivejä niistä modostuu lista (list)
+Metodi palauttaa listan (list), jonka jäseninä on monikoita (tuple)
 
 ```python
 dbconnection2 = dbOperations.DbConnection(settingsDictionary)
