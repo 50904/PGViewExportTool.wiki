@@ -52,14 +52,14 @@ Metodit:
 
 * `getPgTimestamp(self) -> str` : Hakee tietokantapalvelimelta aikaleiman ja muuntaa sen Python-muotoon
 
-* `modifyTableData(self, table: str, column: str, newValue, criteriaColumn: str, criteriaValue) -> None` : Muokataan taulun _table_ sarakkeen colunm 
-arvoksi newValue, kun ehtosarkkeen criteriaColumn arvona on criteriaValue
+* `modifyTableData(self, table: str, column: str, newValue, criteriaColumn: str, criteriaValue) -> None` : Muokataan taulun _table_ sarakkeen _colunm_ 
+arvoksi _newValue_, kun ehtosarkkeen _criteriaColumn_ arvona on _criteriaValue_
 
-* `readAllColumnsFromTable(self, table: str) -> list | None` : Lukee taulun table kaikkien sarakkeiden tiedot
+* `readAllColumnsFromTable(self, table: str) -> list | None` : Lukee taulun _table_ kaikkien sarakkeiden tiedot
 
-* `readColumsFromTable(self, table: str, columns: list) -> list` : Lukee taulusta table listana columns annettujen sarakkeiden tiedot
+* `readColumsFromTable(self, table: str, columns: list) -> list` : Lukee taulusta _table_ listana _columns_ annettujen sarakkeiden tiedot
 
-* `updateBinaryField(self, table: str, column: str, criteriaColumn: str, criteriaValue, data) -> None` : Päivitetään taulun table binäärisaraketta column, kun ehtosarakkeen criteriaColumn arvona on criteriaValue, binääritieto on data-argumenttina
+* `updateBinaryField(self, table: str, column: str, criteriaColumn: str, criteriaValue, data) -> None` : Päivitetään taulun _table_ binäärisaraketta _column_, kun ehtosarakkeen _criteriaColumn_ arvona on _criteriaValue_, binääritieto on data-argumenttina
  
 ### AddToTable
 `addToTable(self, table: str, data: dict)`-metodilla lisätään sanakirjan tiedot taulun uudeksi tietueeksi. Sanakirjan avaimet ovat samat, kuin taulun sarakkeiden nimet. Seuraavassa esimerkissä lisätään tauluun `asiakas` sarakkeiden `etunim` ja `sukunimi` arvot
