@@ -22,6 +22,7 @@ Konstruktorimetodi: `dbconnection = DbConnection(settingsDictionary)`, jossa _se
                       'password': 'Q2werty'}
    dbconnection = DbConnection(settingsDictionary)
 ```
+Palvelimen nimenä `server` voi käyttää palvelimen nimeä tai IP-osoitetta.
 
 ### Ominaisuudet
 
