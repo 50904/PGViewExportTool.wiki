@@ -77,7 +77,7 @@ dbconnection = dbOperations.DbConnection(settingsDictionary)
 dbconnection.addToTable('asiakas', {'etunimi': 'Erkki', 'sukunimi': 'Esimerkki'})
 ```
 ### filterColumsFromTable
-`filterColumsFromTable(self, table: str, columns: list, filter:str) metodi palauttaa annetun ehdon täyttävän tulosjoukon, jonka sarakkeet on määritelty metodin argumentteina.` `filter`-argumentti määritellään FString-komennolla, jotta merkkijonoihin saadaan SQL:n vaatimat puolilainausmerkit `'`.
+`filterColumsFromTable(self, table: str, columns: list, filter:str) metodi palauttaa annetun ehdon täyttävän tulosjoukon, jonka sarakkeet on määritelty metodin argumentteina. `filter`-argumentti määritellään FString-komennolla, jotta merkkijonoihin saadaan SQL:n vaatimat puolilainausmerkit `'`.
 
 Esimerkki:
 ```python
