@@ -31,6 +31,22 @@ Sovellus koostuu seuraavista tiedostoista ja hakemistoista:
 `exportTool.ui` | Sovelluksen käyttöliittymä qml-pohjainen käyttöliittymä
 `exportTool_ui.py` | Käyttöliittymä python-kielellä
 
+## Sovelluksen käyttämät kyselyt
+Sovellus hakee tietokannan `information_schema`-nimiavaruudesta tietoja tietokantaan kuuluvista objekteista. Tietokanna taulut ja näkymät on listattu järjestelmätauluun `tables`. 
 
+Käyttäjätaulut (user tables) ja näkymät (user view) saadaan selville seuraavalla kyselyllä:
 
- 
+```sql
+SELECT table_name, table_type
+	FROM information_schema.tables
+		WHERE table_schema NOT IN ('information_schema', 'pg_catalog');
+```
+Järjestelmätaulut (system tables) ja -näkymät sijaitsevat `information_schema` ja `pg_catalog` nimiavaruuksissa eli skeemoissa. Ne on rajattu kyselyn ulkopuolelle alikyselyllä NOT IN
+Tietokannassa olevien taulujen ja näkymien tyypit saadaan selvitettyä seuraavalla kyselyllä
+
+```sql
+SELECT DISTINCT table_type
+	FROM information_schema.tables
+		WHERE table_type NOT IN ('information_schema', 'pg_catalog');
+```
+`DISTINCT`-määre näyttää arvon vain kerran.
