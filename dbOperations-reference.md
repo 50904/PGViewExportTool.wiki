@@ -77,7 +77,18 @@ dbconnection = dbOperations.DbConnection(settingsDictionary)
 dbconnection.addToTable('asiakas', {'etunimi': 'Erkki', 'sukunimi': 'Esimerkki'})
 ```
 ### filterColumsFromTable
-filterColumsFromTable(self, table: str, columns: list, filter:str) metodi palauttaa annetun ehdon täyttävän tulosjoukon, jonka sarakkeet on määritelty metodin argumentteina.
+`filterColumsFromTable(self, table: str, columns: list, filter:str) metodi palauttaa annetun ehdon täyttävän tulosjoukon, jonka sarakkeet on määritelty metodin argumentteina.`
+
+Esimerkki:
+```python
+ settingsDictionary = {'server': 'localhost',
+                      'port': '5433',
+                      'database': 'testaus',
+                      'userName': 'postgres',
+                      'password': 'Q2werty'}
+   dbconnection = DbConnection(settingsDictionary)
+```
+
 
 ### readAllColumnsFromTable
 Metodi palauttaa listan (list), jonka jäseninä on monikoita (tuple)
