@@ -42,7 +42,7 @@ SELECT table_name, table_type
 		WHERE table_schema NOT IN ('information_schema', 'pg_catalog');
 ```
 Järjestelmätaulut (system tables) ja -näkymät sijaitsevat `information_schema` ja `pg_catalog` nimiavaruuksissa eli skeemoissa. Ne on rajattu kyselyn ulkopuolelle alikyselyllä NOT IN
-Tietokannassa olevien taulujen ja näkymien tyypit saadaan selvitettyä seuraavalla kyselyllä
+Tietokannassa olevien taulujen ja näkymien tyypit saadaan selvitettyä seuraavalla kyselyllä:
 
 ```sql
 SELECT DISTINCT table_type
