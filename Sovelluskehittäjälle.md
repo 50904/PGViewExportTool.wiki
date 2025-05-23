@@ -50,3 +50,17 @@ SELECT DISTINCT table_type
 		WHERE table_type NOT IN ('information_schema', 'pg_catalog');
 ```
 `DISTINCT`-määre näyttää arvon vain kerran.
+
+# CSV-tiedostojen muodostaminen
+
+CSV-tiedostot (Comma Separated Values) ovat yksi tärkeimmistä siirtomuodoista, kun tietoja viedään tietokannoista muihin ohjelmiin tai tuodaan
+muista soveluksista tietokantaa. Koska maailmassa on kaksi desimaalierotin järjestelmää: desimaalipilkku `,` tai desimaalipiste `.`, CSV-tiedostossa
+erotin merkkinä arvojen välillä on joko pilkku `,` (kun käytetään desimaalipistettä) tai puolipiste `;` (kun käytetään desimaalipilkkua). Joissakin
+yhteyksissä käytetään erottimena sarkainta `\t` tai jotain aivain muuta merkkiä, kuten pystyviivaa `|`.
+
+Tietokannasta luettu data on yleensä listamuotoista, josta on helppo muodostaa CSV-tiedostoja käyttämällä **for-in**-silmukoista. Seuraavassa esimerkissä
+muodostetaan CSV-tiedoston otsikot:
+
+```python
+
+```
