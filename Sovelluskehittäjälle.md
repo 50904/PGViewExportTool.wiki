@@ -74,16 +74,16 @@ muodostetaan CSV-tiedoston otsikot:
         headerRow = headerRow [:-1] # Poistetaan viimeisen sarakkeen jälkeen tuleva erotinmerkki
         headerRow = headerRow + '\\n' # Lisätään rivinvaihto
 
+        # Luodaan datarivit
         dataRows = ''
         dataRow = ''
         for row in self.resultSet:
-            print('Rivi', row)
             for columnValue in row:
                 print('Sarake', columnValue)
                 columnValue = str(columnValue)
                 dataRow = dataRow + columnValue + separator 
-            dataRows = dataRows[:-1]
-            dataRows = dataRows + dataRows + '\\n'
+            dataRows = dataRows[:-1] # Poistetaan viimeinen erotimerkki
+            dataRows = dataRows + dataRows + '\\n' # Lisätään rivinvaihtomerkki
 
        
 
