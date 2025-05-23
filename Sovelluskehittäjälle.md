@@ -63,4 +63,31 @@ muodostetaan CSV-tiedoston otsikot:
 
 ```python
 
+    def createCSVdata(self, separator=';', textIdentifier='"'):
+
+        # Luodaan CSV-tiedoston otsikot
+        headerRow = ''
+        for item in self.columnNamesList:
+            headerRow = headerRow + item + separator
+
+        # Poistetaan ostsikkorivin viimeinen erotinmerkki
+        headerRow = headerRow [:-1] # Poistetaan viimeisen sarakkeen jälkeen tuleva erotinmerkki
+        headerRow = headerRow + '\\n' # Lisätään rivinvaihto
+
+        dataRows = ''
+        dataRow = ''
+        for row in self.resultSet:
+            print('Rivi', row)
+            for columnValue in row:
+                print('Sarake', columnValue)
+                columnValue = str(columnValue)
+                dataRow = dataRow + columnValue + separator 
+            dataRows = dataRows[:-1]
+            dataRows = dataRows + dataRows + '\\n'
+
+       
+
+        print('Otsikot:', headerRow)
+        print('Data', dataRows) 
+
 ```
