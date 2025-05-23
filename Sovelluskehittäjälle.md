@@ -79,7 +79,6 @@ muodostetaan CSV-tiedoston otsikot:
         dataRow = ''
         for row in self.resultSet:
             for columnValue in row:
-                print('Sarake', columnValue)
                 columnValue = str(columnValue)
                 dataRow = dataRow + columnValue + separator 
             dataRows = dataRows[:-1] # Poistetaan viimeinen erotimerkki
