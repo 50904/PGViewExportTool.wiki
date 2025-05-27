@@ -50,6 +50,8 @@ Metodit:
 
 * `filterColumsFromTable(self, table: str, columns: list, filter:str) -> list | None` : Lukee taulusta _table_ suodatusehdot _filter_ täyttävät rivit ja näyttää määritellyt sarakkeet_columns_
 
+* `def filterDistinctColumsFromTable(self, table: str, columns: list, filter:str) -> list | None` : Lukee taulusta tai näktmästä ainutkertaiset tietueet eli jättää kaksoisarvot pois
+
 * `def getColumnNames(self, table: str) -> list` : Hakee taulun tai näkymän sarakkeiden nimet
 
 * `getPgTimestamp(self) -> str` : Hakee tietokantapalvelimelta aikaleiman ja muuntaa sen Python-muotoon
